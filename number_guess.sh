@@ -48,7 +48,7 @@ do
   # Check guess against secret number
   if [[ $GUESS -eq $SECRET_NUMBER ]]
   then
-    echo "You guessed it in $GUESS_COUNT tries. The secret number was $SECRET_NUMBER. Welcome back!"
+    echo "You guessed it in $GUESS_COUNT tries. The secret number was $SECRET_NUMBER. Nice job!"
     break
   elif [[ $GUESS -gt $SECRET_NUMBER ]]
   then
