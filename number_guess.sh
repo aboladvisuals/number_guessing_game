@@ -72,3 +72,4 @@ then
   UPDATE_BEST=$($PSQL "UPDATE users SET best_game=$GUESS_COUNT WHERE username='$USERNAME'")
 fi
 
+# Project requirement check
