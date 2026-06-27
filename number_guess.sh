@@ -73,3 +73,4 @@ then
 fi
 
 # Project requirement check
+# Script fully optimized
